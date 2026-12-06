@@ -1,4 +1,4 @@
-name: SuNNy Build Bcore AAR
+name: Sunny Build Bcore AAR
 
 on:
   push:
